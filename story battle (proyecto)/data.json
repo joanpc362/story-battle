@@ -1,0 +1,13 @@
+
+{
+    "historias": [
+        {
+            "titulo": "Historia de ejemplo",
+            "contenido": [
+                "Había una vez un mundo lleno de creatividad.",
+                "Un grupo de amigos decidió crear historias juntos."
+            ],
+            "fecha": "2025-10-23"
+        }
+    ]
+}

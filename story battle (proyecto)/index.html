@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Story Battle</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Story Battle 3.0</h1>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#modos">Modos</a></li>
+        <li><a href="#juego">Juego</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- INICIO -->
+  <section id="inicio" class="section hero">
+    <h2>¡Bienvenido a Story Battle!</h2>
+    <p>Crea historias, compite y deja volar tu imaginación. Cada frase cambia el destino de la historia.</p>
+    <button onclick="scrollToSection('modos')" class="btn-start">¡Elige un modo!</button>
+  </section>
+
+  <!-- MODOS -->
+  <section id="modos" class="section fade-in">
+    <h2>Modos de Juego</h2>
+    <div class="modos-container">
+      <div class="modo" onclick="cambiarModo('rapido')">
+        <h3>⚡ Modo Rápido</h3>
+        <p>Historias de máximo 5 frases.</p>
+      </div>
+      <div class="modo" onclick="cambiarModo('tematico')">
+        <h3>🎭 Modo Temático</h3>
+        <p>Elige entre terror, comedia o fantasía.</p>
+      </div>
+      <div class="modo" onclick="cambiarModo('libre')">
+        <h3>🪶 Modo Libre</h3>
+        <p>Sin límites, escribe todo lo que quieras.</p>
+      </div>
+    </div>
+    <p id="modo-actual" class="modo-actual">Modo actual: ninguno</p>
+
+    <div id="temas" class="temas" style="display:none;">
+      <h3>Elige un tema:</h3>
+      <button onclick="elegirTema('Terror')">👻 Terror</button>
+      <button onclick="elegirTema('Comedia')">😂 Comedia</button>
+      <button onclick="elegirTema('Fantasía')">🧙‍♂️ Fantasía</button>
+    </div>
+  </section>
+
+  <!-- JUEGO -->
+  <section id="juego" class="section fade-in">
+    <h2>Juego colaborativo</h2>
+    <p id="descripcion-juego"></p>
+    <div id="historia" class="historia"></div>
+
+    <input type="text" id="frase" placeholder="Escribe tu frase aquí..." />
+    <div class="botones">
+      <button id="btn-agregar">Agregar frase ✍️</button>
+      <button id="btn-guardar">Guardar 💾</button>
+      <button id="btn-ver">Ver historias 📖</button>
+      <button id="btn-reiniciar">Reiniciar 🔁</button>
+    </div>
+    <p id="mensaje-juego"></p>
+
+    <!-- Modal -->
+    <div id="modal-historias" class="modal">
+      <div class="modal-contenido">
+        <h3>📚 Historias guardadas</h3>
+        <div id="lista-historias"></div>
+        <button id="cerrar-modal">Cerrar ❌</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="section fade-in">
+    <h2>Contacto</h2>
+    <p>¿Tienes ideas o sugerencias? Escríbenos y mejoremos Story Battle.</p>
+    <form id="form-contacto" action="https://formspree.io/f/TU_URL_DE_FORMSPREE" method="POST">
+      <input type="text" name="nombre" placeholder="Tu nombre" required />
+      <input type="email" name="email" placeholder="Tu correo" required />
+      <textarea name="mensaje" placeholder="Tu mensaje" required></textarea>
+      <button type="submit">Enviar ✉️</button>
+    </form>
+    <p id="respuesta"></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Story Battle 3.0 – ¡Cada frase cuenta!</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
